@@ -8,6 +8,11 @@ sites:
     url: https://shakewellwallet.com
   - name: Merchant admin
     url: https://shakewellwallet.com/auth/login
+  # Pass delivery (ticket 14zryuru0gv). Left commented out so the live page is not marked down by a
+  # placeholder. After running `php artisan demo:ensure-sample-card <account_id>` on production, replace
+  # the URL with the "Pass download" line it prints, then uncomment these lines.
+  # - name: Pass delivery
+  #   url: https://REPLACE-WITH-PASS-DOWNLOAD-URL-FROM-demo:ensure-sample-card
 
 status-website:
   cname: status.shakewellwallet.com
