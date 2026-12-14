@@ -8,6 +8,8 @@ sites:
     url: https://shakewellwallet.com
   - name: Merchant admin
     url: https://shakewellwallet.com/auth/login
+  - name: Pass delivery
+    url: https://shakewellwallet.com/passes/0f4f0ed38d5a6c133686637257981051/apple/add
 
 status-website:
   cname: status.shakewellwallet.com
