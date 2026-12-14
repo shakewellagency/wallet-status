@@ -52,5 +52,23 @@
     "timeMonth": 150,
     "timeYear": 150,
     "dailyMinutesDown": {}
+  },
+  {
+    "name": "Pass delivery",
+    "url": "https://shakewellwallet.com/passes/0f4f0ed38d5a6c133686637257981051/apple/add",
+    "icon": "https://icons.duckduckgo.com/ip3/shakewellwallet.com.ico",
+    "slug": "pass-delivery",
+    "status": "up",
+    "uptime": "100.00%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "100.00%",
+    "uptimeYear": "100.00%",
+    "time": 0,
+    "timeDay": 0,
+    "timeWeek": 0,
+    "timeMonth": 0,
+    "timeYear": 0,
+    "dailyMinutesDown": {}
   }
 ]
